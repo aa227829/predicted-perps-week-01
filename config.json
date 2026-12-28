@@ -1,0 +1,1 @@
+{"api_base_url":"https://api.predicted.gg","commit8":"00000000","fast_n":4,"max_drawdown":0.05,"max_pos_frac":0.1,"min_delta_frac":0.01,"poll_interval_sec":300,"signal_threshold":0.004,"slow_n":12,"state_path":"~/workspace/makefun/perps-week/state/state.json","symbols":["BTC-PERP.HYPERLIQUID","ETH-PERP.HYPERLIQUID","SOL-PERP.HYPERLIQUID"]}
